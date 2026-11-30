@@ -3,3 +3,8 @@
 
 # Abre uma exceção para o arquivo de exemplo não ser ignorado
 !**/.env.example
+
+
+seguranca/abuse-report/*
+servidorVPS/docs/*
+
