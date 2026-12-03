@@ -52,7 +52,7 @@ O titânio possui custo unitário elevado de extração e usinagem, mas justific
 | **Gemini 4 Hydrogen** | Real ([ver guia](../Gemini-family.md)) | Velocidade máxima e menor custo diário | Aeronave leve de alta rotatividade e baixo consumo. |
 | **Gemini 4 Neon** | Real ([ver guia](../Gemini-family.md)) | Equilíbrio padrão para código, segurança e raciocínio | Jato comercial moderno: confiável, eficiente e versátil. |
 | **Gemini 4 Carbon** | Real ([ver guia](../Gemini-family.md)) | Fronteira máxima de raciocínio profundo | Propulsão pesada para cargas extremas e longas missões. |
-| **Gemini 4 Titanium** | **Classified** | Relação extrema resistência/peso para missão crítica em escala | Liga aeroespacial: leveza de resposta com rigidez estrutural sob estresse. |
+| **Gemini 4 Titanium** | **Coming soon** | Relação extrema resistência/peso para missão crítica em escala | Liga aeroespacial: leveza de resposta com rigidez estrutural sob estresse. |
 
 ---
 
