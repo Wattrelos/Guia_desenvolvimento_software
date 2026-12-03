@@ -8,7 +8,7 @@ A principal vantagem de filtrar e correlacionar os dados antes de gerar qualquer
 
 ## 1. Quando Usar um Pipeline CLI Leve vs. Stack Completa de Logs
 
-Antes de implementar a automação, vale situar onde essa abordagem se encaixa em relação a uma [Stack Completa de Coleta de Logs](/seguranca/stack-de-coleta-de-logs.md):
+Antes de implementar a automação, vale situar onde essa abordagem se encaixa em relação a uma [Stack Completa de Coleta de Logs](stack-de-coleta-de-logs.md):
 
 | Critério | Binário CLI Dedicado (UFW + Fail2ban) | Stack Completa (Alloy/Vector + Loki + Grafana) |
 | :--- | :--- | :--- |
@@ -551,14 +551,14 @@ Antes de habilitar qualquer disparo automático de e-mail via SMTP/API, observe 
 
 1. **Inicie em Modo *Dry-Run* (Revisão Humana):** Nas primeiras semanas, configure o binário apenas para gerar os arquivos `.txt` e `.json` em `/var/lib/abuse-reports/`. Revise manualmente os relatórios para calibrar seus limiares e expandir sua *allowlist* antes de automatizar o envio.
 2. **Implemente *Cooldown* e Deduplicação:** Nunca denuncie o mesmo IP ou sub-rede mais de uma vez a cada **24 a 72 horas**. Enxurradas de e-mails repetidos prejudicam a reputação do seu servidor de saída e podem resultar em bloqueio pelo destinatário.
-3. **Respeite a LGPD e a Minimização de Dados:** A coleta e preservação de IPs ofensores para defesa cibernética e notificação a provedores enquadra-se no **legítimo interesse de segurança** (LGPD, Art. 7º, IX). Ainda assim, defina retenção automática (ex.: limpar relatórios com mais de 90–180 dias) e evite incluir dados pessoais de usuários legítimos nas amostras de log (consulte os detalhes em [LGPD e Engenharia de Software](/seguranca/LGPD-o-que-guardar.md)).
+3. **Respeite a LGPD e a Minimização de Dados:** A coleta e preservação de IPs ofensores para defesa cibernética e notificação a provedores enquadra-se no **legítimo interesse de segurança** (LGPD, Art. 7º, IX). Ainda assim, defina retenção automática (ex.: limpar relatórios com mais de 90–180 dias) e evite incluir dados pessoais de usuários legítimos nas amostras de log (consulte os detalhes em [LGPD e Engenharia de Software](LGPD-o-que-guardar.md)).
 4. **Reduza a Superfície de Ataque na Origem:** Relatórios de abuso são uma medida reativa/colaborativa. Combine-os com medidas preventivas como bloqueio de portas não essenciais e ocultação de serviços administrativos.
 
 ---
 
 ### Leituras Complementares no Guia:
-* [Arquitetura de Observabilidade: Stack de Coleta de Logs, Auditoria e Telemetria](/seguranca/stack-de-coleta-de-logs.md)
-* [Redução de Superfície de Ataque: Bloqueio de Portas, SSH Oculto e Multiplexação na Porta 443](/seguranca/bloqueando-portas.md)
-* [LGPD e Engenharia de Software: Ciclo de Vida de Dados, Retenção Legal e Arquitetura de Exclusão](/seguranca/LGPD-o-que-guardar.md)
-* [Segurança Proativa: Monitoramento e Resposta a Payloads Anômalos em Rust](/seguranca/reagir-payloads-grandes.md)
-* [Ofuscamento de Rotas Administrativas e Defesa em Profundidade](/seguranca/ofuscamento-rotas-admin.md)
+* [Arquitetura de Observabilidade: Stack de Coleta de Logs, Auditoria e Telemetria](stack-de-coleta-de-logs.md)
+* [Redução de Superfície de Ataque: Bloqueio de Portas, SSH Oculto e Multiplexação na Porta 443](bloqueando-portas.md)
+* [LGPD e Engenharia de Software: Ciclo de Vida de Dados, Retenção Legal e Arquitetura de Exclusão](LGPD-o-que-guardar.md)
+* [Segurança Proativa: Monitoramento e Resposta a Payloads Anômalos em Rust](reagir-payloads-grandes.md)
+* [Ofuscamento de Rotas Administrativas e Defesa em Profundidade](ofuscamento-rotas-admin.md)

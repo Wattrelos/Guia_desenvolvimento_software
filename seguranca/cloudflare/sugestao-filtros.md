@@ -123,7 +123,7 @@ Em vez de gastar uma regra extra de `Skip` (que no plano Free possui restriçõe
 > **Por que essa abordagem é melhor que usar `Skip`?**
 > 1. **Economiza 1 Custom Rule** no limite de 5 regras do plano Free.
 > 2. **Não pula regras posteriores por acidente:** a Regra 4 (subdomínios internos) continua protegendo `prometheus.*` e `grafana.*` mesmo contra acessos em `/.well-known/` ou bots.
-> 3. **Sem falsificação de `User-Agent`:** `cf.client.bot` é validado pela própria Cloudflare via DNS reverso, e `/.well-known/` garante leitura de [security-txt.md](./security-txt.md) e renovação de certificados ACME (Let's Encrypt).
+> 3. **Sem falsificação de `User-Agent`:** `cf.client.bot` é validado pela própria Cloudflare via DNS reverso, e `/.well-known/` garante leitura de [security-txt.md](security-txt.md) e renovação de certificados ACME (Let's Encrypt).
 
 > [!WARNING]
 > **Nunca remova `(ip.src.country ne "BR") and` dessa expressão!**  

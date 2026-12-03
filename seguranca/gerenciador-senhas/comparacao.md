@@ -81,7 +81,7 @@ Para gerenciar acessos de **VPN remota** e infraestrutura de servidores no Debia
 
 * **Independência de rede (*Offline-first*):** Se você estiver sem internet ou dentro de uma rede corporativa isolada precisando autenticar na VPN para acessar recursos internos, o `.kdbx` local continua 100% disponível.
 * **Anexo de arquivos criptografados:** Permite guardar certificados digitais (`.crt`, `.p12`), perfis `.ovpn` (OpenVPN) e arquivos `.conf` (WireGuard) diretamente dentro da entrada da VPN, protegidos pela mesma criptografia do cofre.
-* **Agente SSH integrado pós-VPN:** Assim que você conecta na VPN e abre o terminal no Debian, o KeePassXC já injetou suas chaves SSH no `ssh-agent` para acessar servidores internos sem expor chaves no disco. *(Veja o guia completo em [vps-management.md](./vps-management.md).)*
+* **Agente SSH integrado pós-VPN:** Assim que você conecta na VPN e abre o terminal no Debian, o KeePassXC já injetou suas chaves SSH no `ssh-agent` para acessar servidores internos sem expor chaves no disco. *(Veja o guia completo em [vps-management.md](vps-management.md).)*
 * ***Auto-Type* (quando em sessão X11):** Muitos clientes de VPN e prompts de terminal/NetworkManager não aceitam extensões de navegador; em sessões **X11**, o *Auto-Type* simula o teclado para preencher usuário, senha e TOTP direto na janela do cliente VPN.
 
 ### 5.2. Boas práticas específicas para VPN + Debian 13

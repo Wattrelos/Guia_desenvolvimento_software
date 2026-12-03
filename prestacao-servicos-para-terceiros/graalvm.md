@@ -4,7 +4,7 @@
 > **Resumo Executivo:**
 > Ao compilar uma aplicação Java (**Spring Boot**, **Quarkus** ou **Micronaut**) com **GraalVM Native Image** (*Ahead-Of-Time*), você transforma o `.jar` em um **binário nativo Linux**. Em vez de consumir **300–600+ MB de RAM** e vários segundos para iniciar na JVM tradicional, a aplicação passa a consumir cerca de **40–165 MB de RAM** e inicia em **menos de 300 ms**, permitindo hospedar um e-commerce ou API em uma **VPS mais barata** sem sacrificar estabilidade para o banco de dados.
 
-*(Este guia complementa [requisitos-hospedagem.md](./requisitos-hospedagem.md), especialmente para reduzir a necessidade de planos caros de VPS em projetos Java para pequenos negócios.)*
+*(Este guia complementa [requisitos-hospedagem.md](requisitos-hospedagem.md), especialmente para reduzir a necessidade de planos caros de VPS em projetos Java para pequenos negócios.)*
 
 ---
 
@@ -215,5 +215,5 @@ Como o `native-image` trabalha sob a premissa de *mundo fechado* (*closed-world*
 - [ ] Manter desenvolvimento local na JVM normal e configurar o **build nativo** no PC Linux de build ou no CI/CD (mínimo 8 GB RAM no builder).
 - [ ] Garantir compatibilidade de `glibc` compilando em container compatível com o OS da VPS (Debian/Ubuntu).
 - [ ] Testar os fluxos críticos (checkout, webhooks de pagamento, envio de e-mails) **diretamente no binário nativo** em staging antes de publicar.
-- [ ] Realizar o deploy na VPS apenas com o binário + `systemd` + proxy reverso Nginx com SSL ([requisitos-hospedagem.md](./requisitos-hospedagem.md)).
+- [ ] Realizar o deploy na VPS apenas com o binário + `systemd` + proxy reverso Nginx com SSL ([requisitos-hospedagem.md](requisitos-hospedagem.md)).
 

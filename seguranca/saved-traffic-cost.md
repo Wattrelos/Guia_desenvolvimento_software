@@ -138,7 +138,7 @@ As *Custom Rules* são avaliadas **de cima para baixo**:
 
 Mesmo usando Cloudflare, atacantes frequentemente varrem blocos inteiros de IPv4 tentando acessar o **IP direto do seu servidor** (pulando a CDN). Para economizar recursos de verdade, combine duas medidas no servidor:
 
-1. **Restringir as portas `80`/`443` no firewall** apenas aos IPs oficiais da Cloudflare (veja também [bloqueando-portas.md](./bloqueando-portas.md)).
+1. **Restringir as portas `80`/`443` no firewall** apenas aos IPs oficiais da Cloudflare (veja também [bloqueando-portas.md](bloqueando-portas.md)).
 2. **Retornar `444` no Nginx** para caminhos sensíveis ou inexistentes caso alguma requisição chegue à origem:
 
 ```nginx
@@ -148,7 +148,7 @@ location ~* ^/(\.env|\.git|wp-login\.php|xmlrpc\.php|phpmyadmin) {
 }
 ```
 
-*(Veja também o guia complementar sobre [ofuscamento-rotas-admin.md](./ofuscamento-rotas-admin.md) para reduzir exposição de painéis administrativos.)*
+*(Veja também o guia complementar sobre [ofuscamento-rotas-admin.md](ofuscamento-rotas-admin.md) para reduzir exposição de painéis administrativos.)*
 
 ---
 

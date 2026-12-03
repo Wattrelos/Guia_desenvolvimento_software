@@ -370,7 +370,7 @@ async fn registrar_e_mitigar_ataque(state: &AppState, ip: std::net::IpAddr, tama
 
 ## 8. Camada 6: Auditoria Centralizada e Alertas no SIEM (Grafana Loki)
 
-Emitir o log com `target: "auditoria_seguranca"` conecta a aplicação diretamente à [Stack de Coleta de Logs](/seguranca/stack-de-coleta-de-logs.md).
+Emitir o log com `target: "auditoria_seguranca"` conecta a aplicação diretamente à [Stack de Coleta de Logs](stack-de-coleta-de-logs.md).
 
 ### 1. Visualização e Filtragem com LogQL (Grafana):
 No painel do Grafana, os analistas de segurança podem filtrar tentativas de ataque em tempo real:
@@ -422,6 +422,6 @@ groups:
 ---
 
 ### Leituras Complementares no Guia:
-* [Validação de Strings, Limite de Tamanho e Newtypes em Rust](/boas-praticas/Rust/validacao-string.md)
-* [Stack de Coleta e Centralização de Logs](/seguranca/stack-de-coleta-de-logs.md)
-* [Ofuscamento de Rotas Administrativas e Defesa em Profundidade](/seguranca/ofuscamento-rotas-admin.md)
+* [Validação de Strings, Limite de Tamanho e Newtypes em Rust](../boas-praticas/Rust/validacao-string.md)
+* [Stack de Coleta e Centralização de Logs](stack-de-coleta-de-logs.md)
+* [Ofuscamento de Rotas Administrativas e Defesa em Profundidade](ofuscamento-rotas-admin.md)

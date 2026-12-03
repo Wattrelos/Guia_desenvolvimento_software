@@ -5,7 +5,7 @@
 
 > [!NOTE]
 > **Contexto deste Ensaio:**
-> Este documento integra a série conceitual sobre o hipotético **Gemini 4 Titanium** ([Gemini-4-Titanium.md](./Gemini-4-Titanium.md), [identidade-visual.md](./identidade-visual.md), [areas-de-atuacao.md](./areas-de-atuacao.md) e [termos.md](./termos.md)).
+> Este documento integra a série conceitual sobre o hipotético **Gemini 4 Titanium** ([Gemini-4-Titanium.md](Gemini-4-Titanium.md), [identidade-visual.md](identidade-visual.md), [areas-de-atuacao.md](areas-de-atuacao.md) e [termos.md](termos.md)).
 >
 > Enquanto a análise de áreas de atuação define **onde** falhar não é opção, este texto responde a **quem** deve operar um modelo de fronteira, partindo de um princípio econômico e industrial inevitável: **inteligência de altíssimo custo e alta exigência operacional não foi feita para uso trivial.**
 
@@ -114,10 +114,10 @@ Antes de alocar um modelo de fronteira em qualquer fluxo ou equipe, responda às
 ---
 
 ### 🔗 Documentos Relacionados
-* [Gemini-4-Titanium.md](./Gemini-4-Titanium.md), Tese central da série conceitual.
-* [areas-de-atuacao.md](./areas-de-atuacao.md), Domínios *Safety-Critical* e *Mission-Critical* onde falhar não é opção.
-* [identidade-visual.md](./identidade-visual.md), Estética "Peso-Pena Indestrutível" e a metáfora da cabine de comando.
-* [termos.md](./termos.md), Divulgação controlada, embargos e programas de acesso fechado.
+* [Gemini-4-Titanium.md](Gemini-4-Titanium.md), Tese central da série conceitual.
+* [areas-de-atuacao.md](areas-de-atuacao.md), Domínios *Safety-Critical* e *Mission-Critical* onde falhar não é opção.
+* [identidade-visual.md](identidade-visual.md), Estética "Peso-Pena Indestrutível" e a metáfora da cabine de comando.
+* [termos.md](termos.md), Divulgação controlada, embargos e programas de acesso fechado.
 * [Gemini-family.md](../Gemini-family.md), Modelos ativos oficiais (**Hydrogen**, **Neon** e **Carbon**) e matriz de escolha.
 * [dica-economizar-tokens.md](../dica-economizar-tokens.md) & [economizando-tokens.md](../economizando-tokens.md), Boas práticas de economia e eficiência em fluxos agênticos.
 * [disclaimer.md](../../disclaimer.md), Nota legal de finalidade educacional.

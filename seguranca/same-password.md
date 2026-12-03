@@ -84,7 +84,7 @@ O uso indevido de credenciais alheias para obter vantagem ilícita ou destruir d
 * **Art. 154-A do Código Penal (Lei Carolina Dieckmann / Lei 14.155/2021):** *Invadir dispositivo informático alheio, conectado ou não à rede de computadores, mediante violação indevida de mecanismo de segurança.* Pena: **Reclusão de 1 a 4 anos e multa** (podendo ser ampliada se houver prejuízo econômico ou obtenção de comunicações privadas).
 
 ### 4. Responsabilidade Regulatória (LGPD):
-Conforme abordado no tutorial de [Ciclo de Vida de Dados e LGPD](/seguranca/LGPD-o-que-guardar.md), incidentes decorrentes de credenciais comprometidas que resultem em vazamento de dados pessoais sujeitam a empresa a multas administrativas da ANPD de até **R\$ 50.000.000,00 por infração**, além de publicização obrigatória do incidente.
+Conforme abordado no tutorial de [Ciclo de Vida de Dados e LGPD](LGPD-o-que-guardar.md), incidentes decorrentes de credenciais comprometidas que resultem em vazamento de dados pessoais sujeitam a empresa a multas administrativas da ANPD de até **R\$ 50.000.000,00 por infração**, além de publicização obrigatória do incidente.
 
 ---
 
@@ -188,12 +188,12 @@ graph LR
 ```
 
 * **Passkeys / WebAuthn (FIDO2):** O padrão criptográfico moderno mais seguro da atualidade. A chave privada nunca sai do dispositivo seguro do usuário (TPM / Secure Enclave), tornando ataques de phishing e reutilização de senhas matematicamente impossíveis.
-* **Aplicativos de Autenticação (TOTP):** Como implementado no tutorial de [Port Knocking e Gatekeeper](/seguranca/port-knocking.md), o código de 6 dígitos expira a cada 30 segundos, inviabilizando botnets de *Credential Stuffing*.
+* **Aplicativos de Autenticação (TOTP):** Como implementado no tutorial de [Port Knocking e Gatekeeper](port-knocking.md), o código de 6 dígitos expira a cada 30 segundos, inviabilizando botnets de *Credential Stuffing*.
 
 ---
 
 ### 3. Mitigação na Borda contra Botnets de Credential Stuffing
-Conforme detalhado no guia de [Monitoramento e Resposta a Payloads Anômalos](/seguranca/reagir-payloads-grandes.md):
+Conforme detalhado no guia de [Monitoramento e Resposta a Payloads Anômalos](reagir-payloads-grandes.md):
 * **Rate Limiting no Nginx / Axum:** Limitar tentativas de autenticação para no máximo 5 requisições por minuto por IP.
 * **Account Lockout Exponencial:** Após 5 tentativas falhas para o mesmo usuário, aplicar bloqueio progressivo na memória RAM via **Redis** (1 minuto $\rightarrow$ 5 minutos $\rightarrow$ 30 minutos).
 * **Auditoria de Eventos no Loki:** Emitir logs com `target: "auditoria_seguranca"` para registrar picos de falhas de autenticação (`evento = "falha_login_multiplo"`).
@@ -273,8 +273,8 @@ graph TD
 ---
 
 ### Leituras Complementares no Guia:
-* [Prevenção Contra Roubo de Sessão e Gestão de Tokens](/boas-praticas/security/session-security-manager.md)
-* [Segurança Proativa: Monitoramento e Resposta a Payloads Anômalos em Rust](/seguranca/reagir-payloads-grandes.md)
-* [Stack de Coleta e Centralização de Logs](/seguranca/stack-de-coleta-de-logs.md)
-* [LGPD e Engenharia de Software: Ciclo de Vida e Retenção Legal](/seguranca/LGPD-o-que-guardar.md)
-* [Validação de Strings, Limite de Tamanho e Newtypes em Rust](/boas-praticas/Rust/validacao-string.md)
+* [Prevenção Contra Roubo de Sessão e Gestão de Tokens](../boas-praticas/security/session-security-manager.md)
+* [Segurança Proativa: Monitoramento e Resposta a Payloads Anômalos em Rust](reagir-payloads-grandes.md)
+* [Stack de Coleta e Centralização de Logs](stack-de-coleta-de-logs.md)
+* [LGPD e Engenharia de Software: Ciclo de Vida e Retenção Legal](LGPD-o-que-guardar.md)
+* [Validação de Strings, Limite de Tamanho e Newtypes em Rust](../boas-praticas/Rust/validacao-string.md)

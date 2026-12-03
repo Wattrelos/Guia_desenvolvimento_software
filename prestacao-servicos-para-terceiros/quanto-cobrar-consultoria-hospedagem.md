@@ -53,7 +53,7 @@ Escolher a infraestrutura certa evita que o cliente pague caro por recursos que 
 Para que o pequeno empresário enxergue valor na consultoria e não ache que está pagando apenas para *"escolher um site"*, destaque os benefícios práticos:
 
 * **Economia financeira real:** sua análise evita planos superdimensionados, armadilhas de renovação e taxas extras desnecessárias.
-* **Titularidade e autonomia:** assim como no [registro de domínio](./quanto-cobrar-registro-dominio.md), contrate a hospedagem sempre usando o **CPF ou CNPJ** e os dados de cobrança do próprio cliente, documentando tudo no [Manual de Ativos Digitais (Handover)](./handover.md).
+* **Titularidade e autonomia:** assim como no [registro de domínio](quanto-cobrar-registro-dominio.md), contrate a hospedagem sempre usando o **CPF ou CNPJ** e os dados de cobrança do próprio cliente, documentando tudo no [Manual de Ativos Digitais (Handover)](handover.md).
 * **Repasse direto das faturas:** nunca pague a hospedagem com o seu cartão para cobrar o cliente depois. Gere o link de pagamento ou boleto direto da plataforma para o cliente quitar, evitando bitributação na sua nota fiscal e risco de inadimplência.
 * **Links de afiliado com transparência (opcional):** grandes provedores possuem programas de afiliados que pagam comissão por indicação. Se você indicar apenas serviços em que realmente confia, pode obter uma receita extra do provedor sem encarecer o preço para o cliente.
 
@@ -78,7 +78,7 @@ Apresentar opções em formato de **tabela comparativa** reduz a resistência ao
 | Criação de contas de e-mail profissional | ❌ | Até 3 contas | Até 10 contas |
 | Autenticação anti-spam (`SPF`, `DKIM` e `DMARC`) | ❌ | ❌ | ✅ |
 | Instalação inicial de WordPress (se necessário) | ❌ | ❌ | ✅ |
-| Manual de Ativos Digitais ([Handover](./handover.md) PDF + Editável) | ✅ | ✅ | ✅ |
+| Manual de Ativos Digitais ([Handover](handover.md) PDF + Editável) | ✅ | ✅ | ✅ |
 | **Investimento (Mão de Obra)** | **R$ 120,00** | **R$ 290,00** | **R$ 450,00** |
 
 ### Tabela de Serviços Pontuais e Manutenção (Avulsos)
@@ -112,7 +112,7 @@ flowchart LR
 ## 🎯 6. Dicas de Apresentação para Fechar Mais Vendas
 
 * **Destaque o "Pacote Profissional" como o mais escolhido:** colocar uma etiqueta visual de *"Mais Recomendado"* ou *"Melhor Custo-Benefício"* na coluna do meio aumenta significativamente a taxa de conversão.
-* **Use a autonomia como argumento de venda:** explique ao cliente que, ao contrário de agências que retêm o domínio e a hospedagem, você entrega tudo no nome da empresa dele junto com o [Manual de Ativos Digitais](./handover.md), garantindo liberdade total.
+* **Use a autonomia como argumento de venda:** explique ao cliente que, ao contrário de agências que retêm o domínio e a hospedagem, você entrega tudo no nome da empresa dele junto com o [Manual de Ativos Digitais](handover.md), garantindo liberdade total.
 * **Defina o prazo de entrega por escrito:** deixe claro na proposta que os pacotes iniciais são entregues em até **2 a 3 dias úteis** após a confirmação do pagamento das taxas pelo cliente.
 
 ---

@@ -123,7 +123,7 @@ if (!$pedido->pertenceAoCliente($authContext->usuarioId()) && !$authContext->ehA
 ```
 
 > [!NOTE]
-> Em rotas administrativas, não confie em URLs escondidas como única proteção, combine a checagem de autorização no backend com as demais camadas descritas em [ofuscamento-rotas-admin.md](./ofuscamento-rotas-admin.md).
+> Em rotas administrativas, não confie em URLs escondidas como única proteção, combine a checagem de autorização no backend com as demais camadas descritas em [ofuscamento-rotas-admin.md](ofuscamento-rotas-admin.md).
 
 ---
 

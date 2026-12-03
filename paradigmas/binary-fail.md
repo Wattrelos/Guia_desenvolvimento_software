@@ -153,5 +153,5 @@ Separar explicitamente **valor**, **estado de inicialização** (seja via `Optio
 ---
 
 ### Leituras Complementares no Guia:
-* [C++ vs. Rust: O Mito do Tamanho, a Guerra de Paradigmas e a Nova Era da Engenharia com IA](/paradigmas/C++_vs_Rust.md)
-* [Modelagem de Combinações e Estados Válidos em Rust](/boas-praticas/Rust/modeling-combinations.md)
+* [C++ vs. Rust: O Mito do Tamanho, a Guerra de Paradigmas e a Nova Era da Engenharia com IA](C++_vs_Rust.md)
+* [Modelagem de Combinações e Estados Válidos em Rust](../boas-praticas/Rust/modeling-combinations.md)

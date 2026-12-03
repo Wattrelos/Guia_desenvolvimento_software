@@ -5,7 +5,7 @@
 
 > [!NOTE]
 > **Contexto deste Ensaio:**
-> Assim como nos documentos irmãos [Gemini-4-Titanium.md](./Gemini-4-Titanium.md), [identidade-visual.md](./identidade-visual.md) e [termos.md](./termos.md), **"Gemini 4 Titanium"** é um **arquétipo conceitual e especulativo**, não um produto oficial anunciado pela Google DeepMind (para os modelos reais ativos, consulte [Gemini-family.md](../Gemini-family.md)).
+> Assim como nos documentos irmãos [Gemini-4-Titanium.md](Gemini-4-Titanium.md), [identidade-visual.md](identidade-visual.md) e [termos.md](termos.md), **"Gemini 4 Titanium"** é um **arquétipo conceitual e especulativo**, não um produto oficial anunciado pela Google DeepMind (para os modelos reais ativos, consulte [Gemini-family.md](../Gemini-family.md)).
 >
 > Este ensaio mapeia os domínios de software em que a metáfora do titânio aeronáutico se torna literal: **ambientes onde uma falha não gera apenas um erro na tela, mas perda de vidas, desastres ambientais ou colapso econômico.**
 
@@ -122,7 +122,7 @@ Para que um modelo de IA deixe de ser apenas uma ferramenta de produtividade cot
 1. **Rastreabilidade Bidirecional Completa:** cada artefato sugerido (código, teste ou configuração) deve ligar-se explicitamente ao requisito de segurança, regra normativa e análise de risco que o originou (alinhado a [001_engenharia_de_requisitos.md](../../001_engenharia_de_requisitos.md)).
 2. **Aliança Nativa com Verificação Formal e Linguagens Seguras:** capacidade avançada não apenas em Python/JS, mas em linguagens e ferramentas usadas em engenharia crítica, **Rust** (garantias de memória em compilação), **Ada/SPARK**, **C MISRA-compliant**, **TLA+** e provadores de teoremas.
 3. **Execução Soberana e *Air-Gapped*:** possibilidade de rodar localmente em infraestrutura fechada da instituição (on-premises), sem vazar código-fonte militar, médico ou financeiro para APIs públicas externas.
-4. **Ceticismo Adversarial por Design:** em vez de ser "complacente" e concordar com o usuário, o modelo precisa atuar como revisor cético, procurando ativamente *integer overflows*, *race conditions*, desvios de unidade e falhas silenciosas (como descrito na seção de *Flight Envelope Protection* em [identidade-visual.md](./identidade-visual.md)).
+4. **Ceticismo Adversarial por Design:** em vez de ser "complacente" e concordar com o usuário, o modelo precisa atuar como revisor cético, procurando ativamente *integer overflows*, *race conditions*, desvios de unidade e falhas silenciosas (como descrito na seção de *Flight Envelope Protection* em [identidade-visual.md](identidade-visual.md)).
 5. **Subordinação a Portões Determinísticos e IV&V:** nenhuma saída gerada pode ir para produção por confiança no modelo; tudo passa por compilação estrita, análise estática, testes de mutação, *Independent Verification & Validation* (IV&V) e assinatura humana responsável.
 
 ---
@@ -140,9 +140,9 @@ Antes de adotar qualquer agente ou modelo de IA dentro de um projeto *Safety-Cri
 ---
 
 ### 🔗 Documentos Relacionados
-* [Gemini-4-Titanium.md](./Gemini-4-Titanium.md), Ensaio central da série e a metáfora da cabine de comando.
-* [identidade-visual.md](./identidade-visual.md), Conceito visual, CRM e arquitetura como *guardrail* para agentes.
-* [termos.md](./termos.md), Guia de divulgação controlada, embargos e ética em pré-lançamentos.
+* [Gemini-4-Titanium.md](Gemini-4-Titanium.md), Ensaio central da série e a metáfora da cabine de comando.
+* [identidade-visual.md](identidade-visual.md), Conceito visual, CRM e arquitetura como *guardrail* para agentes.
+* [termos.md](termos.md), Guia de divulgação controlada, embargos e ética em pré-lançamentos.
 * [Gemini-family.md](../Gemini-family.md), Guia dos modelos reais ativos da família Gemini 4 (**Hydrogen**, **Neon** e **Carbon**).
 * [002, Decisões Arquiteturais e ADRs](../../002_decisoes_arquiteturais_e_adrs.md), Resiliência, *fallback* e degradação graciosa em produção.
 * [Portas, Proteções e Contenção de Falhas](../../boas-praticas/ports-protections.md), Práticas defensivas na fronteira do sistema.

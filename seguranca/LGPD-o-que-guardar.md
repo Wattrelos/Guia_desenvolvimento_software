@@ -36,7 +36,7 @@ A organização tem o direito constitucional de preservar evidências para se de
 
 ### 3. Segurança do Controlador e Prevenção a Fraudes (Art. 7º, IX e Art. 11, II, "g")
 O tratamento para fins de segurança de redes e integridade de sistemas é respaldado pelo Legítimo Interesse.
-* O IP de um atacante que realizou tentativas de DoS com payloads anômalos (como visto no tutorial de [Resposta a Payloads Anômalos](/seguranca/reagir-payloads-grandes.md)) pode ser retido temporariamente no Redis e auditado no Loki como evidência forense de legítima defesa cibernética.
+* O IP de um atacante que realizou tentativas de DoS com payloads anômalos (como visto no tutorial de [Resposta a Payloads Anômalos](reagir-payloads-grandes.md)) pode ser retido temporariamente no Redis e auditado no Loki como evidência forense de legítima defesa cibernética.
 
 ---
 
@@ -301,6 +301,6 @@ sequenceDiagram
 ---
 
 ### Leituras Complementares no Guia:
-* [Stack de Coleta e Centralização de Logs](/seguranca/stack-de-coleta-de-logs.md)
-* [Segurança Proativa: Monitoramento e Resposta a Payloads Anômalos em Rust](/seguranca/reagir-payloads-grandes.md)
-* [Ofuscamento de Rotas Administrativas e Defesa em Profundidade](/seguranca/ofuscamento-rotas-admin.md)
+* [Stack de Coleta e Centralização de Logs](stack-de-coleta-de-logs.md)
+* [Segurança Proativa: Monitoramento e Resposta a Payloads Anômalos em Rust](reagir-payloads-grandes.md)
+* [Ofuscamento de Rotas Administrativas e Defesa em Profundidade](ofuscamento-rotas-admin.md)

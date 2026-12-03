@@ -212,7 +212,7 @@ Na prática da engenharia de software moderna (gateways de pagamento como Stripe
 
 ### Por que o POST Ganhou Espaço sobre o PUT?
 1. **Identificadores Gerados no Servidor:** O `PUT /recursos/{id}` exige que o cliente conheça o identificador do recurso com antecedência. No entanto, quase todas as aplicações utilizam chaves primárias sequenciais (*auto-increment*) ou UUIDs gerados no banco de dados.
-2. **APIs Orientadas a Ação / Domínio Rico:** Conforme visto no estudo sobre [Classes Anêmicas e Modelo Rico em Rust](file:///var/www/html/Guia_desenvolvimento_software/boas-praticas/Rust/classes-anemicas.md), a mutação de uma entidade deve refletir intenções de negócio, e não meras atribuições de gaveta de dados:
+2. **APIs Orientadas a Ação / Domínio Rico:** Conforme visto no estudo sobre [Classes Anêmicas e Modelo Rico em Rust](../Rust/classes-anemicas.md), a mutação de uma entidade deve refletir intenções de negócio, e não meras atribuições de gaveta de dados:
    * ❌ `PATCH /pedidos/123 {"status": "CANCELADO"}` (Estilo Anêmico/CRUD)
    * ✅ `POST /pedidos/123/cancelar {"motivo": "Fraude detectada"}` (Comando de Domínio Explícito)
 
@@ -350,7 +350,7 @@ pub async fn atualizar_produto_patch(
 ---
 
 ### Leituras Complementares no Guia:
-* [O Anti-Pattern das Classes Anêmicas e o Modelo Rico em Rust](file:///var/www/html/Guia_desenvolvimento_software/boas-praticas/Rust/classes-anemicas.md)
-* [Validação de Strings, Limite de Tamanho e Newtypes em Rust](file:///var/www/html/Guia_desenvolvimento_software/boas-praticas/Rust/validacao-string.md)
-* [Segurança Proativa: Monitoramento e Resposta a Payloads Anômalos em Rust](file:///var/www/html/Guia_desenvolvimento_software/seguranca/reagir-payloads-grandes.md)
-* [Prevenção Contra Roubo de Sessão e Gestão de Tokens](file:///var/www/html/Guia_desenvolvimento_software/boas-praticas/security/session-security-manager.md)
+* [O Anti-Pattern das Classes Anêmicas e o Modelo Rico em Rust](../Rust/classes-anemicas.md)
+* [Validação de Strings, Limite de Tamanho e Newtypes em Rust](../Rust/validacao-string.md)
+* [Segurança Proativa: Monitoramento e Resposta a Payloads Anômalos em Rust](../../seguranca/reagir-payloads-grandes.md)
+* [Prevenção Contra Roubo de Sessão e Gestão de Tokens](../security/session-security-manager.md)

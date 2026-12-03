@@ -4,7 +4,7 @@
 > **Princípio Central:**
 > Para administrar servidores VPS a partir de múltiplas máquinas Linux (**PC desktop + notebook**), o **KeePassXC** é a solução mais robusta porque mantém suas chaves SSH, senhas de `root`/`sudo`, credenciais de banco de dados, tokens de API e códigos 2FA em **um único arquivo `.kdbx` criptografado** (AES-256 / ChaCha20), injetando chaves privadas **apenas na memória** (`ssh-agent`) enquanto o cofre estiver desbloqueado.
 
-*(Se você ainda está avaliando opções entre gerenciadores locais e em nuvem no Debian, consulte também o comparativo em [comparacao.md](./comparacao.md).)*
+*(Se você ainda está avaliando opções entre gerenciadores locais e em nuvem no Debian, consulte também o comparativo em [comparacao.md](comparacao.md).)*
 
 ---
 

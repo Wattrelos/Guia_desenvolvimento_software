@@ -339,6 +339,6 @@ graph TD
 ---
 
 ### Leituras Complementares no Guia:
-* [Segurança Proativa: Monitoramento e Resposta a Payloads Anômalos em Rust](/seguranca/reagir-payloads-grandes.md)
-* [Validação de Strings, Limite de Tamanho e Newtypes em Rust](/boas-praticas/Rust/validacao-string.md)
-* [Ofuscamento de Rotas Administrativas e Defesa em Profundidade](/seguranca/ofuscamento-rotas-admin.md)
+* [Segurança Proativa: Monitoramento e Resposta a Payloads Anômalos em Rust](reagir-payloads-grandes.md)
+* [Validação de Strings, Limite de Tamanho e Newtypes em Rust](../boas-praticas/Rust/validacao-string.md)
+* [Ofuscamento de Rotas Administrativas e Defesa em Profundidade](ofuscamento-rotas-admin.md)

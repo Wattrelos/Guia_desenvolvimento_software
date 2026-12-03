@@ -1,7 +1,7 @@
 # 📝 Guia de Entrega de Handover ao Cliente (Estratégia Híbrida & Resguardo Profissional)
 
 > [!TIP]
-> **Estratégia Híbrida Recomendada:** Adote sempre duas camadas de proteção ao entregar um **Manual de Ativos Digitais / Handover** (como o do [guia de registro de domínio](./quanto-cobrar-registro-dominio.md)): mantenha uma **versão digital principal** para uso cotidiano e atualizações, e oriente o cliente a guardar uma **cópia física impressa** como plano de contingência contra falhas tecnológicas, bloqueios de e-mail ou perda de acesso.
+> **Estratégia Híbrida Recomendada:** Adote sempre duas camadas de proteção ao entregar um **Manual de Ativos Digitais / Handover** (como o do [guia de registro de domínio](quanto-cobrar-registro-dominio.md)): mantenha uma **versão digital principal** para uso cotidiano e atualizações, e oriente o cliente a guardar uma **cópia física impressa** como plano de contingência contra falhas tecnológicas, bloqueios de e-mail ou perda de acesso.
 
 ---
 

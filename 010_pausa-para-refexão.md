@@ -26,7 +26,7 @@
 
 ### 🏆 A Recomendação Arquitetural: *A Fatia Vertical do Catálogo (Dashboard ➔ Storefront)*
 
-Seguindo o rigor da **Arquitetura em Fatias Verticais (Vertical Slice)** que já documentamos no [`008_implementacao_fatia_vertical.md`](/008_implementacao_fatia_vertical.md), a melhor abordagem **não é fazer todo o Dashboard nem todo o Storefront**, mas sim:
+Seguindo o rigor da **Arquitetura em Fatias Verticais (Vertical Slice)** que já documentamos no [`008_implementacao_fatia_vertical.md`](008_implementacao_fatia_vertical.md), a melhor abordagem **não é fazer todo o Dashboard nem todo o Storefront**, mas sim:
 
 > **Fatia Vertical do Catálogo (Produto & Categoria):**
 > 1. **No Banco:** Rodar as migrations de `categories` e `products`.

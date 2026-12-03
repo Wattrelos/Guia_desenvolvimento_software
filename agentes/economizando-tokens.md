@@ -128,6 +128,6 @@ Na próxima vez em que estiver prestes a pedir uma tarefa mecânica repetitiva a
 
 Para aprofundar outras técnicas de uso inteligente de agentes de IA com alto retorno técnico e mínimo desperdício de contexto:
 
-* **[Engenharia de Contexto com Linguagens Densas](./dica-economizar-tokens.md):** Como usar PlantUML, Mermaid, Gherkin, YAML, OpenAPI e ADRs para substituir prosa prolixa e elevar a precisão dos modelos.
+* **[Engenharia de Contexto com Linguagens Densas](dica-economizar-tokens.md):** Como usar PlantUML, Mermaid, Gherkin, YAML, OpenAPI e ADRs para substituir prosa prolixa e elevar a precisão dos modelos.
 * **[Implementação em Fatia Vertical (VSA: *Vertical Slice Architecture*)](../011_implementacao_fatia_vertical.md):** Como entregar funcionalidades completas de ponta a ponta sem gerar código anêmico em massa.
-* **[Orquestração e Economia na Família Gemini 4](./Gemini-family.md):** Quando acionar modelos rápidos vs. modelos de raciocínio profundo conforme a complexidade da tarefa.
+* **[Orquestração e Economia na Família Gemini 4](Gemini-family.md):** Quando acionar modelos rápidos vs. modelos de raciocínio profundo conforme a complexidade da tarefa.

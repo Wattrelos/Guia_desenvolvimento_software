@@ -19,7 +19,7 @@
 
 ## ⚙️ 1. Como Funciona a Integração na Prática
 
-* **Propriedade do domínio:** o cliente precisa ter um domínio ativo (como no [Registro.br](./quanto-cobrar-registro-dominio.md)) em seu próprio CPF ou CNPJ.
+* **Propriedade do domínio:** o cliente precisa ter um domínio ativo (como no [Registro.br](quanto-cobrar-registro-dominio.md)) em seu próprio CPF ou CNPJ.
 * **Verificação e apontamento de DNS:** no painel de DNS do domínio (Registro.br, Cloudflare ou hospedagem), o técnico insere o registro `TXT` de verificação de posse e os registros `MX` do Google para rotear os e-mails.
 * **Blindagem anti-spam (`SPF`, `DKIM` e `DMARC`):** etapa obrigatória hoje para garantir que as mensagens enviadas não caiam no spam do Gmail, Outlook ou Yahoo.
 
@@ -64,7 +64,7 @@ flowchart LR
 | Criação das caixas de e-mail e apelidos (*aliases*) | Até 3 contas + *aliases* | Até 10 contas + *aliases* |
 | Configuração inicial de assinatura de e-mail padrão | ✅ | ✅ |
 | Orientação de acesso no celular (Android/iOS) e PC | ✅ | ✅ |
-| Atualização do [Manual de Ativos Digitais (Handover)](./handover.md) | ✅ | ✅ |
+| Atualização do [Manual de Ativos Digitais (Handover)](handover.md) | ✅ | ✅ |
 | **Investimento (Mão de Obra)** | **R$ 220,00** | **R$ 350,00** |
 
 ### Serviços Adicionais (Opcionais)
@@ -78,7 +78,7 @@ flowchart LR
 
 * **Não exige hospedagem de site:** destaque ao cliente que ele não precisa pagar servidor de site apenas para ter e-mails profissionais no domínio próprio.
 * **Explique a economia com *Aliases* (Apelidos):** pequenos empresários costumam achar caro pagar 4 ou 5 licenças. Mostre que eles podem contratar **1 ou 2 contas reais** (ex.: `joao@empresa.com.br`) e criar até **30 endereços alternativos gratuitos** (`contato@`, `comercial@`, `financeiro@`) caindo na mesma caixa de entrada.
-* **Garanta a posse do Painel Admin:** cadastre sempre o e-mail principal do sócio como **Superadministrador** e documente no [Handover](./handover.md) que a conta pertence integralmente à empresa.
+* **Garanta a posse do Painel Admin:** cadastre sempre o e-mail principal do sócio como **Superadministrador** e documente no [Handover](handover.md) que a conta pertence integralmente à empresa.
 * **Programa de indicação oficial:** o Google Workspace possui *Referral Program* com comissão por novo usuário e cupons de desconto para o primeiro ano do cliente.
 
 ---

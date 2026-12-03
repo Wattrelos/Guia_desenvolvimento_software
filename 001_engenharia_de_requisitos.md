@@ -65,10 +65,10 @@ Para que uma especificação seja precisa, a engenharia divide o conhecimento em
 
 ## 3. Decifrando a Tríade com Exemplos Reais do Nosso SaaS
 
-Nos arquivos da pasta [`docs/requirements/`](/docs/requirements/), temos a prova viva de como essa separação funciona:
+Nos arquivos da pasta [`docs/requirements/`](docs/requirements/), temos a prova viva de como essa separação funciona:
 
 ### A. Requisitos Funcionais (RF) "O que o sistema FAZ"
-*Arquivo de referência: [docs/requirements/functional/functional_requirements.yaml](/docs/requirements/functional/functional_requirements.yaml)*
+*Arquivo de referência: [docs/requirements/functional/functional_requirements.yaml](docs/requirements/functional/functional_requirements.yaml)*
 
 Descrevem os recursos que o sistema deve fornecer aos atores:
 * **RF001:** O sistema deve permitir o cadastro de produtos com imagens em alta definição.
@@ -79,7 +79,7 @@ Descrevem os recursos que o sistema deve fornecer aos atores:
 ---
 
 ### B. Requisitos Não-Funcionais (RNF) "Como o sistema DEVE SER"
-*Arquivo de referência: [docs/requirements/non_functional/non_functional_requirements.yaml](/docs/requirements/non_functional/non_functional_requirements.yaml)*
+*Arquivo de referência: [docs/requirements/non_functional/non_functional_requirements.yaml](docs/requirements/non_functional/non_functional_requirements.yaml)*
 
 Não dizem respeito a botões ou telas, mas a **critérios de qualidade técnica e restrições arquiteturais**:
 * **RNF002 (Performance):** O tempo de carregamento da página (*Largest Contentful Paint - LCP*) deve ser inferior a 2.5 segundos em conexões 4G.
@@ -90,7 +90,7 @@ Não dizem respeito a botões ou telas, mas a **critérios de qualidade técnica
 ---
 
 ### C. Regras de Negócio (RN) "As Leis Inegociáveis da Empresa"
-*Arquivo de referência: [docs/requirements/business_rules/business_rules.yaml](/docs/requirements/business_rules/business_rules.yaml)*
+*Arquivo de referência: [docs/requirements/business_rules/business_rules.yaml](docs/requirements/business_rules/business_rules.yaml)*
 
 As regras de negócio **existiriam mesmo se o computador não existisse**. Elas são as leis do comércio do cliente:
 * **RN001 (Conversão de Cerâmica):** Revestimentos e pisos cerâmicos são precificados em metros quadrados ($m^2$), porém a venda só pode ser concretizada em caixas fechadas inteiras.

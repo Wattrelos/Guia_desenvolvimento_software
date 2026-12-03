@@ -62,7 +62,7 @@ Atenção do Modelo (Curva em U)
 Se uma regra crítica do domínio (ex.: *"não estornar pedido já faturado"*) ficar enterrada no meio de parágrafos prolixos, ela tem alta probabilidade de ser ignorada.
 
 ### 1.3. A Matemática Desfavorável dos Tokens (Especialmente na Saída e no Re-prompt)
-Em qualquer API ou assinatura moderna (como detalhado em [Família Gemini 4](./Gemini-family.md)), **tokens de saída custam significativamente mais que tokens de entrada** (por exemplo, **5x mais** na linha Gemini 4), e **chats fragmentados multiplicam o custo de entrada**, porque a cada nova mensagem o histórico inteiro precisa ser reenviado ao modelo.
+Em qualquer API ou assinatura moderna (como detalhado em [Família Gemini 4](Gemini-family.md)), **tokens de saída custam significativamente mais que tokens de entrada** (por exemplo, **5x mais** na linha Gemini 4), e **chats fragmentados multiplicam o custo de entrada**, porque a cada nova mensagem o histórico inteiro precisa ser reenviado ao modelo.
 
 Um erro de especificação no Turno 1 gera 6 turnos de correção manual, e o que custaria 300 tokens bem modelados acaba consumindo 15.000+ tokens acumulados.
 
@@ -384,7 +384,7 @@ O agente escreve o código, executa o oráculo no terminal, lê a saída determi
 
 ## 6. Orquestração de Modelos e Economia Financeira (Família Gemini 4)
 
-Linguagens densas ficam ainda mais eficientes quando combinadas com a escolha certa de modelo e parâmetros de execução (consulte o guia completo em [Família Gemini 4](./Gemini-family.md)):
+Linguagens densas ficam ainda mais eficientes quando combinadas com a escolha certa de modelo e parâmetros de execução (consulte o guia completo em [Família Gemini 4](Gemini-family.md)):
 
 1. **Roteie a complexidade para o modelo adequado:**
    * **Gemini 4 Hydrogen** (`low`/`medium` thinking): Ideal para **gerar ou converter formatos densos**, transformar histórias de usuário em **Gherkin**, estruturar **YAML** de requisitos, corrigir sintaxe **Mermaid/PlantUML** ou gerar scaffolding repetitivo com metade do custo por token.
@@ -430,6 +430,6 @@ Antes de pedir à IA para gerar código de uma nova funcionalidade (no TCC, proj
 
 > [!TIP]
 > **Próximos passos recomendados neste Guia:**
-> * Aprenda a escolher o modelo e o *Thinking Level* ideais em [Família Gemini 4](./Gemini-family.md).
+> * Aprenda a escolher o modelo e o *Thinking Level* ideais em [Família Gemini 4](Gemini-family.md).
 > * Veja como estruturar os diretórios de especificação em [Organização de Pastas para Documentação (*Docs-as-Code*)](../artefatos-software/docs-guide.md).
 > * Aprofunde como unir **DDD, VSA, Clean Architecture e CQRS** na modelagem em [Práticas Consagradas de Modelagem](../boas-praticas/established-modeling-practices.md).

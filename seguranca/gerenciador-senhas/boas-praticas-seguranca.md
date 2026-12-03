@@ -37,7 +37,7 @@ flowchart LR
     Recomp --> R3["💾 Backups Externos e Imutáveis"]
 ```
 
-Quando você aplica os conceitos descritos em [vps-management.md](./vps-management.md), você ataca os **dois lados** dessa equação simultaneamente:
+Quando você aplica os conceitos descritos em [vps-management.md](vps-management.md), você ataca os **dois lados** dessa equação simultaneamente:
 
 ### 1.1. Aumentando o Custo ("Casa fortemente protegida e vigiada")
 * **Criptografia forte (`Argon2` + `AES-256` / `ChaCha20` no KeePassXC):** Exige anos de processamento e custo computacional proibitivo para tentar força bruta contra uma frase-senha longa.
@@ -67,7 +67,7 @@ Quando o atacante deixa de agir apenas por ganho financeiro e passa a ser motiva
 
 Quando a motivação do pesquisador é reconhecimento (*"provar que encontrou uma falha"*), oferecer uma saída ética e prestigiada desarma o ataque destrutivo:
 
-* ***Vulnerability Disclosure Policy* (VDP) via `security.txt`:** Mesmo um site pequeno ou VPS pessoal pode publicar `/.well-known/security.txt` (**RFC 9116**) informando um e-mail de contato e agradecendo relatos de boa-fé. *(Veja o passo a passo completo em [security-hall-of-fame.md](./security-hall-of-fame.md).)*
+* ***Vulnerability Disclosure Policy* (VDP) via `security.txt`:** Mesmo um site pequeno ou VPS pessoal pode publicar `/.well-known/security.txt` (**RFC 9116**) informando um e-mail de contato e agradecendo relatos de boa-fé. *(Veja o passo a passo completo em [security-hall-of-fame.md](security-hall-of-fame.md).)*
 * **O poder do "Hall da Fama":** Para muitos pesquisadores independentes, ter o nome creditado em uma página pública de agradecimentos (`Acknowledgments`) ou receber uma carta formal de reconhecimento funciona como portfólio profissional, transformando um potencial invasor em um aliado gratuito.
 
 ### 3.2. Elevando o Risco Pessoal: Defesa Ativa e Dissuasão

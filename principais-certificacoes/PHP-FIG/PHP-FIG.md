@@ -61,28 +61,28 @@ Em vez de uma classe criar os objetos de que precisa para funcionar (como uma co
 
 #### 🔍 O que foi abordado:
 
-1. **Implementação Real de [MySQLConnection.php](/backend/src/Infrastructure/Persistence/Connection/MySQLConnection.php)**:
+1. **Implementação Real de [MySQLConnection.php](../../backend/src/Infrastructure/Persistence/Connection/MySQLConnection.php)**:
    - **Injeção via Construtor**: Pode receber uma instância pré-existente de `PDO` (ideal para mocks ou pools) ou os parâmetros de conexão.
-   - **Integração com [backend/.env](/backend/.env)**: Foi adicionado suporte a carregamento nativo e um método de fábrica `MySQLConnection::createFromEnv()`, que lê as credenciais de `DB_HOST`, `DB_PORT`, `DB_DATABASE`, `DB_USERNAME` e `DB_PASSWORD`.
+   - **Integração com [backend/.env](../../backend/.env)**: Foi adicionado suporte a carregamento nativo e um método de fábrica `MySQLConnection::createFromEnv()`, que lê as credenciais de `DB_HOST`, `DB_PORT`, `DB_DATABASE`, `DB_USERNAME` e `DB_PASSWORD`.
    - **Prepared Statements**: Métodos `query()` e `execute()` com binding de parâmetros e tratamento robusto de erros.
 
-2. **Tipagem e Contrato em [DatabaseConnectionInterface.php](/backend/src/Infrastructure/Persistence/Connection/DatabaseConnectionInterface.php)**:
+2. **Tipagem e Contrato em [DatabaseConnectionInterface.php](../../backend/src/Infrastructure/Persistence/Connection/DatabaseConnectionInterface.php)**:
    - Adicionada tipagem estrita (`declare(strict_types=1);`), suporte a parâmetros de prepared statement (`array $params = []`) e método `getPdo(): ?PDO`.
 
 3. **Demonstração Prática de Intercambiabilidade e Testes**:
-   - Criação de [PostgreSQLConnection.php](/backend/src/Infrastructure/Persistence/Connection/PostgreSQLConnection.php): Mostra como trocar o driver sem alterar a regra de negócio.
-   - Criação de [InMemoryConnection.php](/backend/src/Infrastructure/Persistence/Connection/InMemoryConnection.php): Implementação mock para demonstrar a maior vantagem do DI em relação ao Singleton a capacidade de rodar **testes unitários em milissegundos sem depender de banco de dados**.
+   - Criação de [PostgreSQLConnection.php](../../backend/src/Infrastructure/Persistence/Connection/PostgreSQLConnection.php): Mostra como trocar o driver sem alterar a regra de negócio.
+   - Criação de [InMemoryConnection.php](../../backend/src/Infrastructure/Persistence/Connection/InMemoryConnection.php): Implementação mock para demonstrar a maior vantagem do DI em relação ao Singleton a capacidade de rodar **testes unitários em milissegundos sem depender de banco de dados**.
 
-4. **Script Executável [dependency_injection.php](/principais-certificacoes/PHP-FIG/Design-Patterns/dependency-injection/dependency_injection.php)**:
+4. **Script Executável [dependency_injection.php](Design-Patterns/dependency-injection/dependency_injection.php)**:
    - O arquivo estava vazio (0 bytes). Agora é um script de demonstração completo que executa 3 cenários no terminal:
      1. Conexão real de produção com MySQL lendo o `.env`.
-     2. Migração imediata para PostgreSQL com zero linhas alteradas na classe [OrderService](/principais-certificacoes/PHP-FIG/Design-Patterns/dependency-injection/dependency_injection.php#L31).
+     2. Migração imediata para PostgreSQL com zero linhas alteradas na classe [OrderService](Design-Patterns/dependency-injection/dependency_injection.php#L31).
      3. Teste unitário automatizado com validação de consulta em memória.
 
-5. **Modelagem Visual em [dependency_injection.puml](/principais-certificacoes/PHP-FIG/Design-Patterns/dependency-injection/dependency_injection.puml)**:
+5. **Modelagem Visual em [dependency_injection.puml](Design-Patterns/dependency-injection/dependency_injection.puml)**:
    - Diagrama PlantUML ilustrando a relação entre a camada de aplicação e a camada de infraestrutura via Princípio de Inversão de Dependência (DIP / SOLID).
 
-6. **Tutorial Didático Enriquecido em [dependency_injection.md](/principais-certificacoes/PHP-FIG/Design-Patterns/dependency-injection/dependency_injection.md)**:
+6. **Tutorial Didático Enriquecido em [dependency_injection.md](Design-Patterns/dependency-injection/dependency_injection.md)**:
    - Tabela comparativa direta: **Acoplamento com `new` vs. Singleton vs. Dependency Injection**.
    - Explicação de *Constructor Property Promotion* do PHP 8+.
    - Contextualização com os padrões do mercado: **PSR-11 (Container Interface)** e como containers de DI funcionam em frameworks como Laravel e Symfony.

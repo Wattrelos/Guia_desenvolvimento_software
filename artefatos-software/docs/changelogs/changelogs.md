@@ -189,7 +189,7 @@ Abaixo está o modelo canônico obrigatório para documentar fatias verticais e 
 
 > [!TIP]
 > **Exemplo Prático Canônico:**  
-> Uma implementação completa e real deste padrão pode ser consultada diretamente em [`0040-setup_wizard.md`](/artefatos/docs/changelogs/0040-setup_wizard.md), que documenta com precisão a entrega da fatia vertical do assistente de instalação e setup automatizado.
+> Uma implementação completa e real deste padrão pode ser consultada diretamente em [`0040-setup_wizard.md`](../../../artefatos/docs/changelogs/0040-setup_wizard.md), que documenta com precisão a entrega da fatia vertical do assistente de instalação e setup automatizado.
 
 ---
 

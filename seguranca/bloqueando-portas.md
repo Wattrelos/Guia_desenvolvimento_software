@@ -299,7 +299,7 @@ Configurar firewalls e alterar portas de SSH envolve o risco de você **perder o
 ---
 
 ### Leituras Complementares no Guia:
-* [Ofuscamento de Rotas Administrativas e Defesa em Profundidade](/seguranca/ofuscamento-rotas-admin.md)
-* [Segurança Proativa: Monitoramento e Resposta a Payloads Anômalos em Rust](/seguranca/reagir-payloads-grandes.md)
-* [Stack de Coleta e Centralização de Logs](/seguranca/stack-de-coleta-de-logs.md)
-* [LGPD e Engenharia de Software: Ciclo de Vida e Retenção Legal](/seguranca/LGPD-o-que-guardar.md)
+* [Ofuscamento de Rotas Administrativas e Defesa em Profundidade](ofuscamento-rotas-admin.md)
+* [Segurança Proativa: Monitoramento e Resposta a Payloads Anômalos em Rust](reagir-payloads-grandes.md)
+* [Stack de Coleta e Centralização de Logs](stack-de-coleta-de-logs.md)
+* [LGPD e Engenharia de Software: Ciclo de Vida e Retenção Legal](LGPD-o-que-guardar.md)

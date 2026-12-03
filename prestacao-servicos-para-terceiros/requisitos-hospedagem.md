@@ -61,7 +61,7 @@ Aplicações Java (especialmente **Spring Boot**) possuem consumo de memória ba
 > **Atenção ao plano de 1 vCPU / 4 GB RAM:**
 > Embora apareça como opção econômica inicial, se a loja realmente atingir picos próximos de **100 usuários simultâneos** (navegando, filtrando produtos e fechando carrinho no mesmo minuto), **1 núcleo de vCPU** costuma gerar fila de requisições e lentidão perceptível. Planeje iniciar com **2 vCPU / 4–8 GB** ou deixar o *upgrade* imediato previsto no orçamento.
 >
-> 💡 **Dica de Otimização de Custos:** se você compilar o sistema Java como binário nativo usando **GraalVM Native Image**, o consumo de memória cai de ~400–800 MB para **~40–165 MB**, liberando bastante RAM para o banco de dados em VPS menores. Veja o tutorial completo em [graalvm.md](./graavm.md).
+> 💡 **Dica de Otimização de Custos:** se você compilar o sistema Java como binário nativo usando **GraalVM Native Image**, o consumo de memória cai de ~400–800 MB para **~40–165 MB**, liberando bastante RAM para o banco de dados em VPS menores. Veja o tutorial completo em [graalvm.md](graavm.md).
 
 ---
 
@@ -169,7 +169,7 @@ O e-mail corporativo (`contato@sualoja.com.br`, `pedidos@sualoja.com.br`) é fun
 
 > [!NOTE]
 > **E-mail corporativo vs. E-mail transacional em escala:**
-> Caixas de e-mail comuns possuem limite diário de envio (ex.: 1.000 mensagens/24h). Para o início da loja, funcionam bem; porém, se o volume de notificações automáticas ou campanhas crescer, vale separar os disparos do sistema para um provedor transacional dedicado (Amazon SES, Resend, Mailgun ou Postmark) mantendo o e-mail corporativo apenas para caixas humanas. Veja detalhes de DNS (`SPF`, `DKIM`, `DMARC`) e Google Workspace em [e-mail-corporativo.md](./e-mail-corporativo.md).
+> Caixas de e-mail comuns possuem limite diário de envio (ex.: 1.000 mensagens/24h). Para o início da loja, funcionam bem; porém, se o volume de notificações automáticas ou campanhas crescer, vale separar os disparos do sistema para um provedor transacional dedicado (Amazon SES, Resend, Mailgun ou Postmark) mantendo o e-mail corporativo apenas para caixas humanas. Veja detalhes de DNS (`SPF`, `DKIM`, `DMARC`) e Google Workspace em [e-mail-corporativo.md](e-mail-corporativo.md).
 
 ---
 
@@ -211,16 +211,16 @@ Antes de fechar qualquer plano com o provedor escolhido, alerte o cliente sobre 
 2. **Preço de renovação bem mais alto:** É comum planos anunciarem descontos agressivos no primeiro ciclo e dobrarem (ou triplicarem) o valor na renovação automática.
 3. **Pegadinhas de assinatura e fidelidade:** Verifique se o menor preço mensal exibido exige contratação antecipada de **24 ou 48 meses**, e desmarque add-ons pré-selecionados no carrinho (como SSL pago, sendo que o Let's Encrypt é gratuito).
 4. **O "barato que sai caro":** Provedores com planos extremamente baratos ou "gratuitos" geralmente exigem cartão de crédito cadastrado e aplicam cobranças surpresa por excedente de banda/CPU ou suspendem a conta abruptamente sem aviso prévio.
-5. **Titularidade no nome do cliente:** Contrate domínio, VPS e gateway de pagamento sempre no **CPF/CNPJ e cartão do cliente**, nunca no seu nome como desenvolvedor. Documente todos os acessos conforme [handover.md](./handover.md).
+5. **Titularidade no nome do cliente:** Contrate domínio, VPS e gateway de pagamento sempre no **CPF/CNPJ e cartão do cliente**, nunca no seu nome como desenvolvedor. Documente todos os acessos conforme [handover.md](handover.md).
 
 ---
 
 ## ✅ 7. Checklist de Publicação e Próximos Passos
 
-- [ ] Registrar o domínio no CPF/CNPJ do cliente (consulte [quanto-cobrar-registro-dominio.md](./quanto-cobrar-registro-dominio.md)).
-- [ ] Escolher e provisionar a VPS com margem de CPU/RAM compatível com picos esperados (consulte [quanto-cobrar-consultoria-hospedagem.md](./quanto-cobrar-consultoria-hospedagem.md)).
+- [ ] Registrar o domínio no CPF/CNPJ do cliente (consulte [quanto-cobrar-registro-dominio.md](quanto-cobrar-registro-dominio.md)).
+- [ ] Escolher e provisionar a VPS com margem de CPU/RAM compatível com picos esperados (consulte [quanto-cobrar-consultoria-hospedagem.md](quanto-cobrar-consultoria-hospedagem.md)).
 - [ ] Instalar Java LTS, MySQL/PostgreSQL (escutando só em `127.0.0.1`), Nginx, `systemd` e SSL via Certbot.
-- [ ] Configurar e-mail corporativo com registros `MX`, `SPF`, `DKIM` e `DMARC` (consulte [e-mail-corporativo.md](./e-mail-corporativo.md)).
+- [ ] Configurar e-mail corporativo com registros `MX`, `SPF`, `DKIM` e `DMARC` (consulte [e-mail-corporativo.md](e-mail-corporativo.md)).
 - [ ] Integrar e testar o gateway de pagamento em *sandbox* antes de virar para chaves de produção.
 - [ ] Configurar backups automáticos externos do banco de dados antes da inauguração da loja.
-- [ ] Entregar os acessos e documentação formal ao cliente ([handover.md](./handover.md)).
+- [ ] Entregar os acessos e documentação formal ao cliente ([handover.md](handover.md)).

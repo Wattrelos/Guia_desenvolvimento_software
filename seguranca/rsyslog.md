@@ -177,7 +177,7 @@ Crie `/etc/rsyslog.d/90-remoto.conf` apontando para o servidor central (`@` = UD
 > [!CAUTION]
 > **Nunca exponha a porta `514` (TCP/UDP) diretamente na internet pública:**  
 > O protocolo syslog tradicional trafega em **texto claro** (sem criptografia nem autenticação). Em redes externas/VPS, faça o transporte sempre por **VPN (WireGuard / Tailscale)**, restrinja a origem no UFW (`sudo ufw allow from 192.168.1.0/24 to any port 514 proto tcp`), ou configure **TLS mútuo na porta `6514`** (`rsyslog-gnutls`).  
-> Para cenários conteinerizados ou observabilidade moderna (JSON + Loki + Grafana), considere evoluir para a arquitetura descrita em [stack-de-coleta-de-logs.md](./stack-de-coleta-de-logs.md).
+> Para cenários conteinerizados ou observabilidade moderna (JSON + Loki + Grafana), considere evoluir para a arquitetura descrita em [stack-de-coleta-de-logs.md](stack-de-coleta-de-logs.md).
 
 ---
 
@@ -197,4 +197,4 @@ logger -t teste-rsyslog "Validacao do pipeline de logs OK"
 sudo grep "teste-rsyslog" /var/log/syslog
 ```
 
-* **Leituras relacionadas:** [bloqueando-portas.md](./bloqueando-portas.md) e [stack-de-coleta-de-logs.md](./stack-de-coleta-de-logs.md).
+* **Leituras relacionadas:** [bloqueando-portas.md](bloqueando-portas.md) e [stack-de-coleta-de-logs.md](stack-de-coleta-de-logs.md).

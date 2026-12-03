@@ -2,7 +2,7 @@
 
 > Na segurança ofensiva e defensiva, portas abertas em servidores públicos (como SSH `22`, MySQL `3306` e Redis `6379`) são os alvos primários de scanners automatizados. A técnica de **Port Knocking** (batida de porta) e sua evolução moderna, o **Web-Based Gatekeeper**, mantêm essas portas em modo **DROP** silencioso no firewall por padrão, destrancando o acesso temporariamente apenas para o endereço IP do operador legítimo após a validação de uma credencial ou sinal prévio.
 
-Essa abordagem complementa o [bloqueio de portas e multiplexação na porta 443](/seguranca/bloqueando-portas.md) e o [ofuscamento de rotas administrativas](/seguranca/ofuscamento-rotas-admin.md), criando um ambiente onde o servidor aparenta estar completamente desligado ou inerte para qualquer invasor na internet.
+Essa abordagem complementa o [bloqueio de portas e multiplexação na porta 443](bloqueando-portas.md) e o [ofuscamento de rotas administrativas](ofuscamento-rotas-admin.md), criando um ambiente onde o servidor aparenta estar completamente desligado ou inerte para qualquer invasor na internet.
 
 ---
 
@@ -345,7 +345,7 @@ server {
 ```
 
 > [!TIP]
-> **Ofuscamento de Caminho:** Para reduzir ruídos em scanners de URL, combine esta prática com o [ofuscamento de rotas administrativas](/seguranca/ofuscamento-rotas-admin.md), renomeando a rota pública no seu `.env` para algo imprevisível (ex: `/api/v1/auth/k9f2-dynamic-access-point`).
+> **Ofuscamento de Caminho:** Para reduzir ruídos em scanners de URL, combine esta prática com o [ofuscamento de rotas administrativas](ofuscamento-rotas-admin.md), renomeando a rota pública no seu `.env` para algo imprevisível (ex: `/api/v1/auth/k9f2-dynamic-access-point`).
 
 ---
 
@@ -368,12 +368,12 @@ server {
 2. **Utilize o `nftables` moderno:** Substitua o legado `iptables` por conjuntos com expiração nativa (`flags timeout`). Isso elimina scripts frágeis de agendamento de limpeza de IPs.
 3. **Exija sempre Autenticação Multifator (TOTP):** Nunca utilize apenas uma senha estática na rota de desbloqueio. A obrigatoriedade do código de 6 dígitos que expira em 30 segundos impede que credenciais vazadas abram a infraestrutura.
 4. **Aplique o Princípio do Menor Privilégio:** A aplicação web em Rust deve rodar como usuário não-privilegiado, executando exclusivamente a linha específica do comando `nft add element` via sudo restrito sem senha.
-5. **Integre com a Stack de Logs:** Registre todas as tentativas de liberação de portas (bem-sucedidas ou rejeitadas) com `target: "auditoria_seguranca"`, permitindo que o [Grafana Loki](/seguranca/stack-de-coleta-de-logs.md) alerte a equipe em caso de anomalias.
+5. **Integre com a Stack de Logs:** Registre todas as tentativas de liberação de portas (bem-sucedidas ou rejeitadas) com `target: "auditoria_seguranca"`, permitindo que o [Grafana Loki](stack-de-coleta-de-logs.md) alerte a equipe em caso de anomalias.
 
 ---
 
 ### Leituras Complementares no Guia:
-* [Redução de Superfície de Ataque: Bloqueio de Portas e Multiplexação na 443](/seguranca/bloqueando-portas.md)
-* [Ofuscamento de Rotas Administrativas e Defesa em Profundidade](/seguranca/ofuscamento-rotas-admin.md)
-* [Segurança Proativa: Monitoramento e Resposta a Payloads Anômalos em Rust](/seguranca/reagir-payloads-grandes.md)
-* [Stack de Coleta e Centralização de Logs](/seguranca/stack-de-coleta-de-logs.md)
+* [Redução de Superfície de Ataque: Bloqueio de Portas e Multiplexação na 443](bloqueando-portas.md)
+* [Ofuscamento de Rotas Administrativas e Defesa em Profundidade](ofuscamento-rotas-admin.md)
+* [Segurança Proativa: Monitoramento e Resposta a Payloads Anômalos em Rust](reagir-payloads-grandes.md)
+* [Stack de Coleta e Centralização de Logs](stack-de-coleta-de-logs.md)

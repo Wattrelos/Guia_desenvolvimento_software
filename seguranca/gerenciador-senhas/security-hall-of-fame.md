@@ -4,7 +4,7 @@
 > **Princípio Central:**
 > Criar o arquivo padrão `/.well-known/security.txt` (**RFC 9116**) na raiz pública do seu site estabelece um canal oficial e padronizado para que pesquisadores de segurança reportem falhas de boa-fé antes que sejam exploradas, transformando potenciais invasores motivados por reconhecimento em aliados da sua segurança.
 
-*(Veja o contexto estratégico por trás dessa prática em [boas-praticas-seguranca.md](./boas-praticas-seguranca.md).)*
+*(Veja o contexto estratégico por trás dessa prática em [boas-praticas-seguranca.md](boas-praticas-seguranca.md).)*
 
 ---
 

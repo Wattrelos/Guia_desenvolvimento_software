@@ -121,7 +121,7 @@ A lógica de divulgação escalonada aparece com clareza na evolução recente d
 ### 5.1. Evolução de Nomenclatura e Liberação Gradual
 * **Substituição funcional com clareza de papel:** o **Gemini 4 Hydrogen** assumiu o espaço de modelo ágil e econômico de uso diário (antes ocupado pela linha *Flash*), otimizado para velocidade e fluxos rotineiros com agentes.
 * **Abertura progressiva de modelos de fronteira:** modelos de alta capacidade voltados à engenharia complexa e cibersegurança (como o **Gemini 4 Carbon**, associado inicialmente a programas controlados de defesa cibernética) costumam passar primeiro por ambientes de validação rigorosa antes da liberação ampliada para desenvolvedores, planos **Google AI Pro/Ultra** e ecossistemas como o **Google Antigravity**.
-* **Papel estratégico de codinomes em pré-lançamento:** em cenários hipotéticos ou programas fechados, adotar um elemento químico como codinome de trabalho, por exemplo, **Titanium** (metáfora de alta resistência estrutural aliada à leveza, explorada conceitualmente em [Gemini-4-Titanium.md](./Gemini-4-Titanium.md) e [identidade-visual.md](./identidade-visual.md)), permite alinhar expectativas com especialistas que já operam agentes em produção antes da definição de um nome comercial definitivo.
+* **Papel estratégico de codinomes em pré-lançamento:** em cenários hipotéticos ou programas fechados, adotar um elemento químico como codinome de trabalho, por exemplo, **Titanium** (metáfora de alta resistência estrutural aliada à leveza, explorada conceitualmente em [Gemini-4-Titanium.md](Gemini-4-Titanium.md) e [identidade-visual.md](identidade-visual.md)), permite alinhar expectativas com especialistas que já operam agentes em produção antes da definição de um nome comercial definitivo.
 
 ### 5.2. Por Que Essa Estratégia Funciona na Indústria
 1. **Segmentação por maturidade técnica:** restringir a fase inicial a operadores experientes gera *feedbacks* profundos sobre orquestração de agentes, segurança e confiabilidade antes da escala comercial.
@@ -145,5 +145,5 @@ Antes de publicar qualquer texto, aula, vídeo ou postagem em rede social sobre 
 
 * **Documentação Oficial de Modelos:** [Google DeepMind, Gemini Models](https://deepmind.google/models/gemini/)
 * **Guia da Família Ativa:** [Gemini-family.md](../Gemini-family.md)
-* **Ensaios Conceituais Relacionados:** [Gemini-4-Titanium.md](./Gemini-4-Titanium.md) e [identidade-visual.md](./identidade-visual.md)
+* **Ensaios Conceituais Relacionados:** [Gemini-4-Titanium.md](Gemini-4-Titanium.md) e [identidade-visual.md](identidade-visual.md)
 * **Conformidade e Fair Use do Repositório:** [disclaimer.md](../../disclaimer.md)

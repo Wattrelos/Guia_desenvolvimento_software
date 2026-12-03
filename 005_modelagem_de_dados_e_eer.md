@@ -25,7 +25,7 @@ Como estudante e desenvolvedor, é muito comum ter a seguinte dúvida:
 
 ### A Resposta:
 - **Para a ESTRUTURA e o ESTADO (Dados): SIM!**  
-  Um diagrama EER bem modelado como o nosso [`docs/database/EERDiagram.puml`](/docs/database/EERDiagram.puml) contém 100% das informações necessárias para mapear tabelas, tipos de dados, chaves primárias, chaves estrangeiras e cardinalidades.
+  Um diagrama EER bem modelado como o nosso [`docs/database/EERDiagram.puml`](docs/database/EERDiagram.puml) contém 100% das informações necessárias para mapear tabelas, tipos de dados, chaves primárias, chaves estrangeiras e cardinalidades.
 - **Para o COMPORTAMENTO e REGRAS (Negócio): NÃO!**  
   O banco armazena o estado dos dados, mas o software executa regras dinâmicas (ex: *como* a senha é criptografada, *quando* o desconto pode ser aplicado, ou *quais* eventos devem ser disparados). Essas regras não cabem em um diagrama EER sem torná-lo ilegível e visualmente poluído.
 
